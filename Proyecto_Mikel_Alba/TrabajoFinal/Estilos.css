@@ -1,0 +1,426 @@
+/* Fondo general */
+body {
+    /* Color de fondo cálido */
+    background-color: #FFDDB4;
+    /* Elimina margen por defecto */
+    margin: 0;
+    /* Elimina padding por defecto */
+    padding: 0;
+    /* Fuente general de la web */
+    font-family: Arial, sans-serif;
+}
+
+/*______________________________Estilos para el navbar______________________________*/
+.navbar {
+    /*Usamos Flex para alinear elementos en fila */
+    display: flex;
+    /* Centrar verticalmente */
+    align-items: center;
+    background-color: #DB8660;
+    /* Espacios interno */
+    padding: 20px;
+    list-style: none;
+}
+
+/* Cada <li> dentro del navbar necesita posición relativa para desplegables */
+nav ul li {
+    /* IMPORTANTE para el desplegable */
+    position: relative;
+}
+
+.navbar ul {
+    border-radius: 10px 10px 10px 10px;
+    padding: 10px 20px;
+    border-color: black 1;
+
+}
+
+/* Estilo de lista horizontal dentro del navbar */
+nav ul {
+    list-style: none;
+    /* Mostrar los items en fila */
+    display: flex;
+    /* Para la separación entre botones */
+    gap: 20px;
+}
+
+.navbar button {
+    display: inline-block;
+    /* Espaciado interno */
+    padding: 10px 20px;
+    background-color: #c97c5d;
+    color: black;
+    border-radius: 20px;
+    font-weight: bold;
+    /* Para hacer el cambio suave de transicion */
+    transition: color 0.3s;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+
+    /*Falta decidir que color hay que poner*/
+    opacity: 3;
+    visibility: visible;
+    /* este será el color del texto al pasar el mouse */
+    color: white;
+
+}
+
+
+.menudesplegable {
+    /*Tene que estar oculto por defecto */
+    display: none;
+    position: absolute;
+    background-color: #c97c5d;
+    list-style: none;
+    padding: 0;
+    border-color: black;
+    border: 1px;
+    border-style: solid;
+}
+
+.menudesplegable li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+
+}
+
+
+.menudesplegable ul a:hover {
+    background-color: #f0f0f0;
+}
+
+/* Mostrar menú al hacer pasar sobre Productos */
+.desplegable:hover .menudesplegable {
+    display: block;
+
+}
+
+/*Imagen Logo*/
+.logo img {
+    width: 100px;
+    height: 50px;
+    border-radius: 20px;
+}
+
+.contenedorImagenSuperior img {
+    width: 100%;
+    height: 50vh;
+    object-fit: cover;
+}
+
+
+.contenedorTextosInferior {
+    background-color: #c97c5d;
+    color: white;
+    margin: 20px auto;
+    max-width: 600px;
+    text-align: justify;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.contenedorBotones {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.contenedorBotones button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #c97c5d;
+    color: black;
+    border-radius: 20px;
+    font-weight: bold;
+
+
+}
+
+.contenedorBotones a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+
+/*Cambio de color al pasar el mouse*/
+.contenedorBotones button:hover,
+.contenedorBotones a:hover {
+
+    /*Falta decidir que color hay que poner*/
+    color: black;
+}
+
+
+/*______________________________Estilos la página de Productos______________________________*/
+
+/* Contenido principal */
+.contenedor {
+    display: inline-block;
+    /* Ancho relativo a la ventana */
+    width: 100%;
+   
+    padding-bottom: 5%;
+    padding-top: 5%;
+    /* Espacio entre filas o elementos*/
+    gap: 20px;
+}
+
+
+h2 {
+    text-align: center;
+    font-size: 48px;
+    color: #DB8660;
+    margin-bottom: 50px;
+    text-shadow: 1px 1px 2px;
+}
+
+.fila {
+    /* Flex para organizar cajas en fila */
+    display: flex;
+    /* Mismo Espacio entre divs */
+    gap: 20px;
+    /* Separación inferior entre filas */
+    margin-bottom: 40px;
+}
+
+.fila1 .caja {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* para altura mínima igual para todos */
+    min-height: 250px;
+    border: 1px solid #ccc;
+    padding: 30px;
+    margin: 30px;
+    background-color: #DB8660;
+    border-radius: 20px 20px 20px 20px;
+}
+
+.fila2 .caja {
+    flex: 1;
+    display: flex;
+    /* Imagen arriba y texto debajo */
+    flex-direction: column;
+    /* Centrar horizontalmente */
+    align-items: center;
+    /*para misma altura */
+    min-height: 250px;
+    border: 1px solid #ccc;
+    /* Espaciado interno */
+    padding: 30px;
+    /* Separación entre cajas */
+    margin: 30px;
+    margin-bottom: 40px;
+    background-color: #DB8660;
+    border-radius: 20px 20px 20px 20px;
+}
+
+.caja {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+
+
+.caja img {
+    /* ocupa todo el ancho de la caja */
+    width: 100%;
+    /* altura uniforme */
+    height: 80%;
+    /* recorta la imagen si es necesario */
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.caja p {
+    margin: 0;
+    font-size: 14px;
+    font-size: 14px;
+}
+
+.precio {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+/*______________________________Estilos para la ventnana del Contactanos______________________________*/
+
+.contenedorPrincipal {
+    margin-bottom: 50px;
+}
+
+.contenedorInferior {
+    display: flex;
+    gap: 30px;
+}
+
+.textoInforativoIzq {
+    padding: 30px;
+    flex: 1;
+}
+
+.formularioDerch {
+    flex: 1;
+    padding: 30px;
+
+}
+
+.formularioDerch form {
+    isplay: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #DB8660;
+    border-radius: 20px;
+    border-bottom: 10px;
+    border-top: 10px;
+    margin: 40px auto;
+    padding: 30px;
+
+}
+
+.form-row {
+    display: grid;
+    gap: 15px;
+}
+
+.form-row.two-columns {
+    grid-template-columns: 1fr 1fr;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+
+.botonFormulario {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.botonFormulario button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #FFDDB4;
+    color: black;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: color 0.5s;
+
+}
+
+/*Cambio de color al pasar el mouse*/
+.botonFormulario button:hover {
+
+    color: white;
+}
+
+
+/*______________________________Estilos para el Footer______________________________*/
+
+.footer {
+    /* Siempre visible en la parte inferior */
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #C97C5D;
+    text-align: center;
+    padding: 20px;
+    /*Usamos Flex para centrar contenido */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+
+}
+
+.footer p {
+    margin: 0;
+    color: black;
+    font-weight: bold;
+}
+
+.footer a {
+    /* Color de los enlaces */
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer a:hover {
+    /* Cambia de color al pasar el mouse */
+    color: #FFDDB4;
+}
+
+
+/*______________________________Estilos para Responsive______________________________*/
+
+
+@media (max-width: 1200px) {
+    .contenedorPequeño {
+        /* 2 columnas en pantallas pequeñas */
+        grid-template-columns: repeat(2, 1fr);
+        gap: 50px;
+    }
+
+    h2 {
+        /* Reducir tamaño de título cuando se haga mas pequeño*/
+        font-size: 36px;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    .contenedorPequeño {
+        /* 2 columnas en pantallas pequeñas */
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+
+    }
+
+    h2 {
+        /* Reducir tamaño de título cuando se haga mas pequeño*/
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 500px) {
+    .contenedorPequeño {
+        /* 2 columnas en pantallas pequeñas */
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    h2 {
+        /* Reducir tamaño de título cuando se haga mas pequeño*/
+        font-size: 36px;
+    }
+}
